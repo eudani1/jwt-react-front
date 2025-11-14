@@ -1,0 +1,155 @@
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  background-color: #f0f2f5; 
+  color: #343a40; 
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 60px;
+}
+
+#root {
+  width: 100%;
+  max-width: 800px; 
+  margin: 0 20px 40px; 
+}
+
+h1 {
+  color: #0056b3; 
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 700; 
+  letter-spacing: 0.5px;
+  font-size: 2.2em;
+}
+
+
+.auth-card {
+  background-color: #ffffff;
+  padding: 35px;
+  margin-bottom: 30px;
+  border-radius: 12px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+  border: 1px solid #e9ecef;
+  transition: transform 0.3s ease-in-out;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px); 
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.auth-card h2 {
+  color: #0056b3;
+  border-bottom: 2px solid #e9ecef;
+  padding-bottom: 12px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 1.5em;
+}
+
+
+input[type="email"],
+input[type="password"] {
+  background-color: #f8f9fa; 
+  color: #495057; 
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ced4da; 
+  border-radius: 6px; 
+  box-sizing: border-box;
+  font-size: 17px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); 
+  outline: none;
+  background-color: #ffffff; 
+}
+
+
+button {
+  background-color: #007bff; 
+  color: white;
+  padding: 14px 25px; 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s, transform 0.1s;
+  width: 100%; 
+  margin-top: 10px; 
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0); 
+}
+
+button:disabled {
+  background-color: #adb5bd; 
+  cursor: not-allowed;
+  opacity: 0.7;
+  box-shadow: none;
+}
+
+
+.private-button {
+  background-color: #28a745; 
+  margin-top: 25px; 
+}
+
+.private-button:hover {
+  background-color: #1e7e34;
+}
+
+
+.message-base {
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.message-success {
+  color: #0c6e1e; 
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+
+}
+
+.message-error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+
+}
+
+
+.private-result {
+  margin-top: 25px;
+  padding: 20px;
+  background-color: #f8f9fa; 
+  border-radius: 8px;
+  border-left: 5px solid #28a745;
+  font-family: 'Consolas', 'Courier New', monospace;
+  white-space: pre-wrap;
+  font-size: 0.95em;
+  color: #495057;
+  overflow-x: auto; 
+}
